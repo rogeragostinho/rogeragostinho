@@ -1,43 +1,24 @@
-<h1> Olá <img src="https://emojis.slackmojis.com/emojis/images/1577305505/7373/hand_wave.gif?1577305505" width="50" />, está tudo bem?</h1>
+# Olá! 👋
 
-###
+Sou **Roger Agostinho**, estudante de Engenharia Informática na Universidade Católica de Angola, em Luanda.
 
-<p align="left">Meu nome é Roger Agostinho e sou em desenvolvedor web full-stack, de Luanda, Angola</p>
+Tenho interesse em tecnologia, desenvolvimento de software e no universo dos dados. Gosto de compreender como os sistemas funcionam e de construir soluções através da programação.
 
-###
+### Atualmente
 
-<h2 align="left">Sobre mim</h2>
+- 🐍 A aprofundar os meus conhecimentos em Python.
+- 🗄️ A trabalhar com SQL e bases de dados relacionais.
+- 📚 A estudar Engenharia de Dados.
+- 🛠️ A desenvolver projetos para consolidar os meus conhecimentos.
 
-###
+### Tecnologias
 
-<p align="left">✨ Criando bugs dese 2020<br>📚 Atualmente estou aprendendo Java <br>🎯 Objetivos: Aprender muito mais<br></p>
+\<div>   \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg)" height="40" alt="Python" />   \&nbsp;   \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg)" height="40" alt="PostgreSQL" />   \&nbsp;   \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg)" height="40" alt="MySQL" />   \&nbsp;   \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg)" height="40" alt="Git" />   \&nbsp;   \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg)" height="40" alt="GitHub" /> \</div>
 
-###
+### Contacto
 
-<h2 align="left">Eu codifico com</h2>
+- [LinkedIn](https://www.linkedin.com/)
 
-###
+---
 
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg" height="40" alt="react logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/laravel/laravel-original.svg" height="40" alt="typescript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bootstrap/bootstrap-original-wordmark.svg" height="40" alt="nextjs logo"  />
-  <img width="12" />
-  <!--<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" height="40" alt="storybook logo"  />
-  <img width="12" />-->
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original-wordmark.svg" height="40" alt="nodejs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original-wordmark.svg" height="40" alt="nestjs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original-wordmark.svg" height="40" alt="jest logo"  />
-</div>
-
-###
-<!---
-rogeragostinho/rogeragostinho is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+*"Always learning, always building."*
